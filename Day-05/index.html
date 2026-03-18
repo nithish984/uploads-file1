@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="about.html">About Us</a>
+    <a href="product.html">Products</a>
+    
+    
+    <h1>Expense Tracker</h1>
+    
+    <div id="form">
+        <form>
+            <input type="text" id="title" placeholder="Expense Tracker"/>
+            <input type="number" id="amount" placeholder="Amount"/>
+            <select id="category">
+                <option selected disabled>Select Expense Category</option>
+                <option value="food">Food</option>
+                <option value="transport">Transport</option>
+                <option value="shopping">Shopping</option>
+                <option value="bills">Bills</option>
+            </select>
+            <input type="date" id="date"/>
+            <button onclick="addExpense()">Add Expense</button>          
+         </form>
+    </div>/#form
+
+  <h2>Totel Spent: <span id="total>0</span></h2>
+
+ <table>
+    <therad>
+        <tr>
+            <th>Title</th>
+            <th>Amount</th>
+            <th>category</th>
+            <th>Actions</th>
+        </tr>
+    </therad> id=""
+ </table>
+
+
+
+
+
+
+</body>
+</html>
